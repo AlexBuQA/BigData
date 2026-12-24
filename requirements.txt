@@ -1,0 +1,9 @@
+# Если на Windows PySpark 4.x работает нестабильно
+# (ошибка "Timed out while waiting for the Python worker"),
+# замените версию на: pyspark==3.5.3
+pyspark==4.3.0
+pandas>=2.0
+matplotlib>=3.8
+seaborn>=0.13
+jupyter>=1.0
+ipykernel>=6.29
