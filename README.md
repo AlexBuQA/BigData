@@ -37,8 +37,8 @@ covid19-bigdata-project/
 1. Клонировать репозиторий и перейти в папку проекта:
 
 ```bash
-git clone <url-репозитория>
-cd covid19-bigdata-project
+git clone https://github.com/AlexBuQA/BigData.git
+cd BigData
 ```
 
 2. Создать виртуальное окружение и установить зависимости:
